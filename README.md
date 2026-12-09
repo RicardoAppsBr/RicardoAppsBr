@@ -1,5 +1,6 @@
 
 <div align="center">
+<img src="./monograma_github.jpg" width="200" alt="Ricardo - Inteligência que transforma">
 
 # Ricardo | RicardoAppsBr
 
