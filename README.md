@@ -51,20 +51,19 @@ profissional na área de tecnologia.
 
 ## 🚀 Portfólio de projetos
 
-| Projeto | Finalidade |
-| --- | --- |
-| [Neon Star Defender Reborn](https://github.com/RicardoAppsBr/neon-star-defender-reborn) | Evolução de jogo espacial HTML5 |
-| Neon Star Defender | Jogo espacial para navegadores |
-| AutoCare Pro | Gestão de manutenção veicular |
-| Orçamento Fácil Pro | Gestão financeira pessoal |
-| AgendaFácil Pro | Gestão para profissionais autônomos |
+| Projeto | Finalidade | Situação |
+| --- | --- | --- |
+| [Neon Star Defender Reborn](https://github.com/RicardoAppsBr/neon-star-defender-reborn) | Jogo espacial HTML5 | Protótipo experimental Alpha |
+| Neon Star Defender | Jogo espacial para navegadores | Projeto anterior — link em verificação |
+| AutoCare Pro | Gestão de manutenção veicular | Projeto — disponibilidade em verificação |
+| Orçamento Fácil Pro | Gestão financeira pessoal | Projeto — disponibilidade em verificação |
+| AgendaFácil Pro | Gestão para profissionais autônomos | Projeto em planejamento |
 
-Os projetos encontram-se em diferentes etapas de
-planejamento, desenvolvimento, testes e aprimoramento.
+Os projetos fazem parte do meu processo de
+desenvolvimento e aprimoramento profissional.
 
-Meu objetivo é desenvolver soluções digitais com foco
+Meu objetivo é criar soluções digitais com foco
 em qualidade, segurança, usabilidade e inovação.
-
 
 ## 📚 Desenvolvimento profissional
 
