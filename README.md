@@ -51,15 +51,20 @@ profissional na área de tecnologia.
 
 ## 🚀 Portfólio de projetos
 
-| Projeto | Descrição |
+| Projeto | Finalidade |
 | --- | --- |
-| Neon Star Defender | Jogo espacial HTML5 |
-| AutoCare Pro | Aplicativo de manutenção veicular |
-| Orçamento Fácil Pro | Gestão de orçamento e despesas |
-| AgendaFácil Pro | Projeto de gestão para profissionais autônomos |
+| [Neon Star Defender Reborn](https://github.com/RicardoAppsBr/neon-star-defender-reborn) | Evolução de jogo espacial HTML5 |
+| Neon Star Defender | Jogo espacial para navegadores |
+| AutoCare Pro | Gestão de manutenção veicular |
+| Orçamento Fácil Pro | Gestão financeira pessoal |
+| AgendaFácil Pro | Gestão para profissionais autônomos |
 
-Projetos em diferentes etapas de planejamento,
-desenvolvimento, testes e aprimoramento.
+Os projetos encontram-se em diferentes etapas de
+planejamento, desenvolvimento, testes e aprimoramento.
+
+Meu objetivo é desenvolver soluções digitais com foco
+em qualidade, segurança, usabilidade e inovação.
+
 
 ## 📚 Desenvolvimento profissional
 
