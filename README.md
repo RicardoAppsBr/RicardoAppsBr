@@ -54,15 +54,15 @@ profissional na área de tecnologia.
 | Projeto | Finalidade | Situação |
 | --- | --- | --- |
 | [Neon Star Defender Reborn](https://github.com/RicardoAppsBr/neon-star-defender-reborn) | Jogo espacial HTML5 | Protótipo experimental Alpha |
-| Neon Star Defender | Jogo espacial para navegadores | Projeto anterior — link em verificação |
-| AutoCare Pro | Gestão de manutenção veicular | Projeto — disponibilidade em verificação |
-| Orçamento Fácil Pro | Gestão financeira pessoal | Projeto — disponibilidade em verificação |
-| AgendaFácil Pro | Gestão para profissionais autônomos | Projeto em planejamento |
+| Neon Star Defender | Jogo espacial para navegadores | Versão anterior — link em verificação |
+| AutoCare Pro | Gestão de manutenção veicular | Disponibilidade em verificação |
+| Orçamento Fácil Pro | Gestão financeira pessoal | Disponibilidade em verificação |
+| AgendaFácil Pro | Gestão para profissionais autônomos | Em planejamento |
 
-Os projetos fazem parte do meu processo de
-desenvolvimento e aprimoramento profissional.
+Os projetos encontram-se em diferentes etapas de
+planejamento, desenvolvimento, testes e aprimoramento.
 
-Meu objetivo é criar soluções digitais com foco
+Meu objetivo é desenvolver soluções digitais com foco
 em qualidade, segurança, usabilidade e inovação.
 
 ## 📚 Desenvolvimento profissional
@@ -76,9 +76,19 @@ em qualidade, segurança, usabilidade e inovação.
 
 ## 💼 Oportunidades profissionais
 
-Aberto a projetos freelancer, colaborações
-e oportunidades de desenvolvimento tecnológico,
-conforme escopo e disponibilidade.
+Disponível para avaliar projetos freelancer,
+colaborações e oportunidades nas seguintes áreas:
+
+- Desenvolvimento de páginas e aplicativos web.
+- Soluções digitais para pequenos negócios.
+- Inteligência artificial generativa.
+- Automação de processos.
+- Desenvolvimento de jogos HTML5.
+- Prototipagem de produtos digitais.
+
+Cada projeto será avaliado individualmente,
+considerando requisitos, viabilidade técnica,
+prazo, segurança e disponibilidade.
 
 ## 📫 Contato
 
